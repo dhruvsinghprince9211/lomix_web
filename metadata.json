@@ -1,0 +1,8 @@
+{
+  "name": "LOMIX CONSULTANCY",
+  "description": "One Partner. Every Business Solution. Strategic consulting across web development, branding, video editing, AI automation, market research, business growth, and R&D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-navy: #111827;
+    --color-charcoal: #20242C;
+    --color-warmwhite: #F8F9FB;
+    --color-coolgrey: #E8EBF0;
+    --color-slategrey: #657080;
+    --color-champagnegold: #D8B77A;
+    --color-champagnegold-hover: #C5A465;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #111827;
+    background-color: #F8F9FB;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  .font-mono-tech {
+    font-family: 'Space Grotesk', system-ui, monospace;
+  }
+}
+
+/* Custom corporate scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F9FB;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #657080;
+}
+
+/* Subtle focus ring in champagne gold */
+:focus-visible {
+  outline: 2px solid #D8B77A;
+  outline-offset: 2px;
+}
